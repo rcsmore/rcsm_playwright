@@ -14,7 +14,7 @@ CI/CD pipelines are used to automate the build, test, and deployment processes.
 4. git add . >> to add all the files to the staging area
 5. git commit -m "first commit" >> to commit the changes to the local repository
 6. git branch -M main >> to rename the default branch to main
-7. git remote add origin https://github.com/roy95robin/BFPWJ502FRAMEWORK.git
+7. git remote add origin https://github.com/rcsmore/rcsm_playwright.git
 8. git push -u origin main
 
 
@@ -23,22 +23,23 @@ CI/CD pipelines are used to automate the build, test, and deployment processes.
 
 1. clone the repository inside your local system. 
     --> git clone <repository_url>
-        git clone https://github.com/roy95robin/BFPWJS02FRAMEWORK.git
+    --> git clone https://github.com/rcsmore/rcsm_playwright.git
 2. After clone is done, we need to install some dependencies inside the project.
     --> npm install
-    --> npm init playwright@latest
+    --> npm init playwright@latest 
+    (it is because while cloning at first time it not include node_modules, playwright-report & test-result folders)
 3. Now we have make some changes to the code 
-    ** we will never push the code directly to the main/master branch
+    ** we will never push the code directly to the main/master branch ever
     ** we have to create the local branch and push the code to the remote/local branch.
 4. create the new local branch and switch to that branch.
     --> git checkout -b <branch_name>
-    --> git checkout -b TestBranch02
+    --> git checkout -b TestBranch02 (generaly we use module name on which we work)
 5. check if you're on the local branch or not.
     --> git branch
 6. Git status >> to check the changes made to the codebase.
 7. git add. 
 8. git commit -m "commit message"
-9. git push 
-// you might see an up stream errot. we need to set the upstream path. 
+9. git push  (while first time pushing code, we might see an up stream error.hence we need to set the upstream path.)
+
 after line 9 suggestion command will be shown in the terminal.
 use the command to push the coe to the remote branch.
